@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-09T19:34:29.885Z",
+  "updatedAt": "2026-12-10T21:33:05.400Z",
   "supplier": "JetLife Fashion — 0832CLUB",
   "source": "https://www.jetlifefashion.com",
   "total": 240,
@@ -1462,6 +1462,19 @@
    "images": [],
    "createdAt": "2022-10-26T06:45:36Z",
    "top": true,
+   "isNew": false,
+   "recent": false
+  },
+  {
+   "id": 3393,
+   "name": "Anti Social Social Club AsscAC T-shirt",
+   "price": 88,
+   "currency": "$",
+   "imageCount": 14,
+   "cover": "https://www.jetlifefashion.com/uploads/e05c7a66/403e5385_thumb.jpeg",
+   "images": [],
+   "createdAt": "2022-08-01T20:37:50Z",
+   "top": false,
    "isNew": false,
    "recent": false
   },
@@ -3268,19 +3281,6 @@
    "cover": "https://www.jetlifefashion.com/uploads/1606e89b/2dcfdbed_thumb.jpeg",
    "images": [],
    "createdAt": "2022-07-31T13:05:07Z",
-   "top": false,
-   "isNew": false,
-   "recent": false
-  },
-  {
-   "id": 2990,
-   "name": "carhartt",
-   "price": 88,
-   "currency": "$",
-   "imageCount": 26,
-   "cover": "https://www.jetlifefashion.com/uploads/1071999e/a011a428_thumb.jpeg",
-   "images": [],
-   "createdAt": "2022-07-31T13:04:49Z",
    "top": false,
    "isNew": false,
    "recent": false
